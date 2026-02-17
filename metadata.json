@@ -1,0 +1,7 @@
+{
+  "name": "Vehicle Drive Log System",
+  "description": "A comprehensive system for tracking employee vehicle usage for commuting, featuring automated cost calculation, period management (16th-15th), and AI License Plate Recognition (LPR).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
